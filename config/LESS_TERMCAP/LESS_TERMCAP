@@ -1,5 +1,5 @@
 # Less Colors for Man Pages
-# Less Colors for Man Pages (Nordic Slate & Cyan)
+# Less Colors for Man Pages (Custom colours)
 # export LESS_TERMCAP_mb=$'\E[0;103m' # begin blinking (commented as modern manual pages do not have a tag for blinking text)
 export LESS_TERMCAP_md=$'\E[0;93m'                              # begin bold (amber)
 export LESS_TERMCAP_so=$'\E[38;5;255;48;5;96m'                  # begin standout-mode (crisp white on deep plum)
