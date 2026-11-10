@@ -31,8 +31,8 @@ Man pages default to using the less terminal pager for viewing.
 
 - Spacebar: Page down (one full screen).
 - b: Page up (one full screen).
-- j / Down Arrow: Scroll down one line.
-- k / Up Arrow: Scroll up one line.
+- j: Down Arrow: Scroll down one line.
+- k: Up Arrow: Scroll up one line.
 - g: Jump to the very beginning of the page.
 - G: Jump to the very end of the page.
 - /pattern: Search forward for a word or regex pattern.
