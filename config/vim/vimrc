@@ -343,4 +343,3 @@ augroup END
     nmap <silent> [e <Plug>(ale_previous_wrap)  " Jump to previous lint error/warning
     nmap <silent> ]e <Plug>(ale_next_wrap)      " Jump to next lint error/warning
     nmap <leader>af :ALEFix<CR>                 " Manually trigger ALEFix
-```[cite: 4]
